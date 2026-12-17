@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" fill="#111315"/>
+  <rect x="4" y="4" width="56" height="56" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Topographic Strata Geometric S-Prism -->
+  <path d="M14 21L38 14L50 18L26 25L14 21Z" fill="#FFFFFF"/>
+  <path d="M14 33L38 26L50 30L26 37L14 33Z" fill="#FFFFFF" fill-opacity="0.72"/>
+  <path d="M14 45L38 38L50 42L26 49L14 45Z" fill="#FFFFFF" fill-opacity="0.42"/>
+  <!-- Laser Datum Benchmark Point -->
+  <rect x="44" y="12" width="8" height="8" fill="#D93829"/>
+</svg>

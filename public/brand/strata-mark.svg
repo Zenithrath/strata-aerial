@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="1.5" y="1.5" width="61" height="61" fill="#111315" stroke="#111315" stroke-width="3"/>
+  <!-- Stepped Topographic Strata Bands -->
+  <path d="M13 21.5L39 14L51 18L25 25.5L13 21.5Z" fill="#FFFFFF"/>
+  <path d="M13 33.5L39 26L51 30L25 37.5L13 33.5Z" fill="#FFFFFF" fill-opacity="0.7"/>
+  <path d="M13 45.5L39 38L51 42L25 49.5L13 45.5Z" fill="#FFFFFF" fill-opacity="0.38"/>
+  <!-- Swiss Laser Datum Point -->
+  <rect x="44" y="11" width="8.5" height="8.5" fill="#D93829"/>
+</svg>

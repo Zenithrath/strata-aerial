@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" fill="none">
+  <!-- Mark -->
+  <rect width="64" height="64" fill="#FFFFFF"/>
+  <path d="M13 21.5L39 14L51 18L25 25.5L13 21.5Z" fill="#111315"/>
+  <path d="M13 33.5L39 26L51 30L25 37.5L13 33.5Z" fill="#111315" fill-opacity="0.65"/>
+  <path d="M13 45.5L39 38L51 42L25 49.5L13 45.5Z" fill="#111315" fill-opacity="0.35"/>
+  <rect x="44" y="11" width="8.5" height="8.5" fill="#D93829"/>
+  <!-- Hairline Divider -->
+  <line x1="82" y1="12" x2="82" y2="52" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Wordmark -->
+  <text x="98" y="37" fill="#FFFFFF" font-family="'Space Grotesk', 'Inter', Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="5">STRATA</text>
+  <rect x="266" y="29" width="7" height="7" fill="#D93829"/>
+  <text x="99" y="53" fill="#A1A6AD" font-family="'IBM Plex Mono', monospace" font-size="9.5" font-weight="500" letter-spacing="2.8">AERIAL GEOSPATIAL SYSTEMS</text>
+</svg>

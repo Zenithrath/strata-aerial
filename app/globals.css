@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-display), "Space Grotesk", system-ui, sans-serif;
+  --font-sans: var(--font-sans), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "IBM Plex Mono", ui-monospace, monospace;
+}
+
+:root {
+  --bg-canvas: #f4f4f0;
+  --bg-surface: #ffffff;
+  --bg-recessed: #eaeae4;
+  --ink-primary: #111315;
+  --ink-secondary: #565b62;
+  --border-hairline: #dcdcd5;
+  --accent-laser: #d93829;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  overflow-x: clip;
+}
+
+/* Precision Swiss instrument slider */
+.strata-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  background: #cdcDC4;
+  outline: none;
+  cursor: pointer;
+}
+
+.strata-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background: #111315;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px #111315;
+  cursor: ew-resize;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.strata-range::-webkit-slider-thumb:hover {
+  background: #d93829;
+  box-shadow: 0 0 0 1px #d93829;
+  transform: scale(1.08);
+}
+
+.strata-range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 0;
+  background: #111315;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px #111315;
+  cursor: ew-resize;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
